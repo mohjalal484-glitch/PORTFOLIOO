@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mohammed Jalal — Cloud &amp; DevOps Engineering Intern</title>
+  <meta
+    name="description"
+    content="Portfolio of Mohammed Jalal, B.Voc IT student at Christ College (Autonomous), Irinjalakuda and Cloud Computing & DevOps Engineering Intern at Acadeno Research and Innovation Centre."
+  />
+  <meta name="theme-color" content="#090b10" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%2338bdf8'/%3E%3Cstop offset='100%25' stop-color='%23818cf8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%230b0f18'/%3E%3Crect x='2' y='2' width='60' height='60' rx='14' fill='none' stroke='url(%23g)' stroke-width='3'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='Inter,sans-serif' font-size='24' font-weight='700' fill='%23f1f5f9'%3EMJ%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle ambient gradient backdrop -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="bg-grid"></div>
+  </div>
+
+  <!-- Top Navigation -->
+  <header class="site-header">
+    <nav class="nav-inner" aria-label="Primary navigation">
+      <a href="#top" class="brand" id="nav-brand">
+        <span class="brand-badge" id="brand-monogram">MJ</span>
+        <span class="brand-name" id="brand-name">Mohammed Jalal</span>
+      </a>
+
+      <div class="nav-links">
+        <a href="#projects">Work</a>
+        <a href="#stack">Stack</a>
+        <a href="#experience">Experience</a>
+        <a href="#certifications">Certs</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="icon-btn"
+          id="theme-toggle"
+          aria-label="Switch color theme"
+          title="Toggle light/dark theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <a href="#contact" class="btn btn-primary btn-sm">Let’s talk</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top" class="page-shell">
+    <!-- ── Hero Bento Row ────────────────────────────────────────────────── -->
+    <section class="bento-grid hero-row" aria-label="Introduction">
+      <!-- Main Hero Card -->
+      <article class="bento-card card-hero span-8 reveal">
+        <div class="card-glow" aria-hidden="true"></div>
+        <div class="hero-top">
+          <div class="status-pill" id="availability-pill">
+            <span class="pulse-dot" id="availability-dot" aria-hidden="true"></span>
+            <span id="availability-text">Open to Cloud &amp; DevOps internships &amp; junior roles</span>
+          </div>
+          <span class="mono-label" id="hero-role">Cloud &amp; DevOps Engineering Intern</span>
+        </div>
+
+        <h1 class="hero-headline" id="hero-headline">
+          Building automated cloud labs, containers, and reliable CI/CD pipelines.
+        </h1>
+
+        <p class="hero-bio" id="hero-bio"></p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">
+            Explore Work
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14M13 5l7 7-7 7"></path>
+            </svg>
+          </a>
+          <button type="button" class="btn btn-secondary" id="copy-email-hero">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2"></rect>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+            </svg>
+            <span id="copy-email-label">Copy email</span>
+          </button>
+          <a href="#contact" class="btn btn-ghost" id="resume-link">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3v12m0 0-4-4m4 4 4-4"></path>
+              <path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"></path>
+            </svg>
+            Resume
+          </a>
+        </div>
+      </article>
+
+      <!-- Profile / Live Status Card -->
+      <aside class="bento-card card-profile span-4 reveal">
+        <div class="profile-header">
+          <div class="avatar-ring">
+            <div class="avatar-core" id="profile-monogram">MJ</div>
+          </div>
+          <div class="profile-meta">
+            <h2 class="profile-name" id="profile-name">Mohammed Jalal</h2>
+            <p class="profile-location" id="profile-location">Irinjalakuda, Kerala, India</p>
+          </div>
+        </div>
+
+        <div class="profile-terminal" aria-label="Current status summary">
+          <div class="terminal-bar">
+            <span class="dot red"></span>
+            <span class="dot amber"></span>
+            <span class="dot green"></span>
+            <span class="terminal-title">status.yaml</span>
+          </div>
+          <pre class="terminal-body"><span class="tk-key">degree</span>: <span class="tk-str">B.Voc IT</span>
+<span class="tk-key">focus</span>: <span class="tk-str" id="terminal-focus">AWS, Docker, K8s &amp; CI/CD</span>
+<span class="tk-key">intern</span>: <span class="tk-ok">Acadeno Research</span>
+<span class="tk-key">clock</span>: <span class="tk-num" id="live-clock">--:--:--</span></pre>
+        </div>
+
+        <div class="social-row" id="social-links" aria-label="Social profiles"></div>
+      </aside>
+    </section>
+
+    <!-- ── Metrics Bento Row ─────────────────────────────────────────────── -->
+    <section class="bento-grid metrics-row" id="metrics-grid" aria-label="Key impact metrics"></section>
+
+    <!-- ── Projects Section ──────────────────────────────────────────────── -->
+    <section id="projects" class="section-block" aria-labelledby="projects-heading">
+      <div class="section-header reveal">
+        <div>
+          <span class="section-eyebrow">Selected Work</span>
+          <h2 id="projects-heading" class="section-title">Infrastructure &amp; Platform Case Studies</h2>
+        </div>
+        <div class="filter-bar" id="project-filters" role="tablist" aria-label="Filter projects by domain"></div>
+      </div>
+
+      <div class="bento-grid projects-grid" id="projects-grid"></div>
+    </section>
+
+    <!-- ── Stack & Experience Bento Row ──────────────────────────────────── -->
+    <section class="bento-grid split-row" aria-label="Skills and experience">
+      <article id="stack" class="bento-card card-stack span-5 reveal">
+        <div class="card-heading">
+          <span class="section-eyebrow">Toolkit</span>
+          <h2 class="card-title">Cloud &amp; DevOps Stack</h2>
+        </div>
+        <div class="stack-groups" id="stack-groups"></div>
+      </article>
+
+      <article id="experience" class="bento-card card-experience span-7 reveal">
+        <div class="card-heading">
+          <span class="section-eyebrow">Journey</span>
+          <h2 class="card-title">Experience &amp; Education</h2>
+        </div>
+        <ol class="timeline" id="experience-list"></ol>
+      </article>
+    </section>
+
+    <!-- ── Certifications & Contact Bento Row ────────────────────────────── -->
+    <section class="bento-grid bottom-row" aria-label="Certifications and contact">
+      <article id="certifications" class="bento-card card-certs span-5 reveal">
+        <div class="card-heading">
+          <span class="section-eyebrow">Credentials</span>
+          <h2 class="card-title">Certifications &amp; Learning</h2>
+        </div>
+        <div class="certs-list" id="certs-list"></div>
+      </article>
+
+      <article id="contact" class="bento-card card-contact span-7 reveal">
+        <div class="contact-aurora" aria-hidden="true"></div>
+        <div class="contact-inner">
+          <span class="section-eyebrow">Get in touch</span>
+          <h2 class="contact-title">Let’s connect and build in the cloud.</h2>
+          <p class="contact-copy">
+            Open to Cloud &amp; DevOps internships, junior SRE/platform opportunities, collaborations,
+            and open-source projects—feel free to reach out anytime.
+          </p>
+
+          <div class="contact-email-box">
+            <code id="contact-email-text">mohammed.jalal@example.com</code>
+            <button type="button" class="btn btn-primary btn-sm" id="copy-email-contact">Copy</button>
+          </div>
+
+          <div class="contact-actions">
+            <a class="btn btn-secondary" id="mailto-link" href="mailto:mohammed.jalal@example.com">
+              Open mail client
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17 17 7M7 7h10v10"></path>
+              </svg>
+            </a>
+            <div class="social-row compact" id="contact-socials"></div>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p id="footer-copy">© 2026 Mohammed Jalal. All rights reserved.</p>
+      <div class="footer-meta">
+        <span class="mono-label">Static HTML · CSS · JS · Zero build</span>
+        <a href="#top" class="back-top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Case Study Detail Modal -->
+  <div class="modal-backdrop" id="project-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card" role="document">
+      <div class="modal-header">
+        <div>
+          <span class="section-eyebrow" id="modal-meta">Kubernetes · 2026</span>
+          <h2 id="modal-title" class="modal-title">Project Title</h2>
+        </div>
+        <button type="button" class="icon-btn" id="modal-close" aria-label="Close project details">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
