@@ -37,4 +37,18 @@ Since there is no build step, upload the folder directly to:
 - **GitHub Pages** — Push to a repo, enable Pages on `main` / root folder.
 - **Cloudflare Pages** — Connect the repo (build command empty, output directory `/`).
 - **Netlify** — Drag and drop this folder into Netlify Drop.
-- **AWS S3 + CloudFront** — Sync the four files to a private bucket behind CloudFront with OAC.
+- **AWS S3 + CloudFront** — Automated via `.github/workflows/deploy-aws.yml` on every push to `main`.
+
+## Auto-Deploy to AWS with GitHub Actions
+
+In your GitHub repository, go to **Settings → Secrets and variables → Actions → New repository secret** and add:
+
+| Secret | Required | Example |
+| :--- | :--- | :--- |
+| `AWS_ACCESS_KEY_ID` | Yes | IAM user access key (S3 sync + optional CloudFront invalidation) |
+| `AWS_SECRET_ACCESS_KEY` | Yes | IAM user secret key |
+| `AWS_REGION` | Yes | `ap-south-1` |
+| `S3_BUCKET` | Yes | `my-portfolio-bucket-name` |
+| `CLOUDFRONT_DISTRIBUTION_ID` | Optional | `E123456789ABCD` |
+
+Once added, every push to `main` (or manual run from the **Actions** tab) updates your S3 bucket and invalidates CloudFront automatically.
