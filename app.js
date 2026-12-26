@@ -32,7 +32,7 @@
   const updateMetaTheme = () => {
     const meta = document.querySelector('meta[name="theme-color"]');
     if (meta) {
-      meta.setAttribute("content", root.getAttribute("data-theme") === "light" ? "#f4f6fa" : "#080b12");
+      meta.setAttribute("content", root.getAttribute("data-theme") === "light" ? "#f6f4fb" : "#0b0716");
     }
   };
   updateMetaTheme();
